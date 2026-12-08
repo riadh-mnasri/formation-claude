@@ -20,7 +20,7 @@ Les exemples Java utilisent un modèle et des vecteurs de test. Le serveur MCP n
 | Correction Kotlin dans Claude Code | [Projet Gradle](exemples/livraison-kotlin), [commandes et prompts](guide/prompts-et-commandes.md#claude-code), [correctif](exemples/correction-livraison) | La livraison est offerte dès 50 €. Les tests couvrent 49,99 €, 50 € et 50,01 €. |
 | Cowork, skills, MCP et agent | [Notes de réunion](exemples/cowork), [skill](exemples/livraison-kotlin/.claude/skills/verifier-seuil/SKILL.md), [agent](exemples/livraison-kotlin/.claude/agents/relecteur-seuil.md), [guide](guide/prompts-et-commandes.md) | Ouvrir la source, contrôler la commande exécutée et relire le rapport. |
 
-Le [parcours de 30 minutes](guide/claude-code-30-minutes.md) contient les repères de la vidéo Claude Code. Les [fiches](guide/fiches.md), les [chapitres](guide/chapitres.txt) et les [sous-titres français](guide/formation-fr.srt) de la formation précédente sur Claude web restent disponibles, ainsi que les [références officielles](guide/references.md).
+Le [parcours de 30 minutes](guide/claude-code-30-minutes.md) contient les repères de la vidéo Claude Code. Les [fiches](guide/fiches.md), les [chapitres](guide/chapitres.txt) et les [sous-titres français](guide/formation-fr.srt) de la formation précédente sur Claude web restent disponibles, ainsi que les [références officielles](guide/references.md). Les [nouveautés depuis le tournage](guide/references.md#nouveautés-depuis-le-tournage-décembre-2026) résument ce qui a changé en décembre 2026.
 
 ## Tester le projet Kotlin
 
